@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-02T10:25:36.910876",
+  "last_run": "2026-12-03T14:45:50.860393",
   "bills": {
     "119-hr-187": {
       "bill_id": "119-hr-187",
@@ -6750,6 +6750,13 @@
       "doc_type": "Rule",
       "publication_date": "2026-12-02",
       "first_seen": "2026-12-02T10:25:05.420684"
+    },
+    "2026-24530": {
+      "document_number": "2026-24530",
+      "title": "Pesticide Registration Review; Decisions for Captan and Pyrimethanil; Notice of Availability",
+      "doc_type": "Notice",
+      "publication_date": "2026-12-03",
+      "first_seen": "2026-12-03T14:45:14.296618"
     }
   },
   "committee_items": {
@@ -12045,6 +12052,510 @@
       "declaration_date": "2026-11-26",
       "designated_area": "Indian River (County)",
       "first_seen": "2026-12-01T01:28:20.447199"
+    },
+    "4965-KS-Mitchell (County)": {
+      "disaster_number": 4965,
+      "declaration_title": "SEVERE STORMS, STRAIGHT-LINE WINDS, TORNADOES, AND FLOODING",
+      "state": "KS",
+      "incident_type": "Severe Storm",
+      "declaration_date": "2026-12-01",
+      "designated_area": "Mitchell (County)",
+      "first_seen": "2026-12-03T14:45:46.222721"
+    },
+    "4963-AL-Dallas (County)": {
+      "disaster_number": 4963,
+      "declaration_title": "HURRICANE ISAIAS",
+      "state": "AL",
+      "incident_type": "Hurricane",
+      "declaration_date": "2026-12-01",
+      "designated_area": "Dallas (County)",
+      "first_seen": "2026-12-03T14:45:46.222721"
+    },
+    "4963-AL-Houston (County)": {
+      "disaster_number": 4963,
+      "declaration_title": "HURRICANE ISAIAS",
+      "state": "AL",
+      "incident_type": "Hurricane",
+      "declaration_date": "2026-12-01",
+      "designated_area": "Houston (County)",
+      "first_seen": "2026-12-03T14:45:46.222721"
+    },
+    "4963-AL-Henry (County)": {
+      "disaster_number": 4963,
+      "declaration_title": "HURRICANE ISAIAS",
+      "state": "AL",
+      "incident_type": "Hurricane",
+      "declaration_date": "2026-12-01",
+      "designated_area": "Henry (County)",
+      "first_seen": "2026-12-03T14:45:46.222721"
+    },
+    "4963-AL-Coffee (County)": {
+      "disaster_number": 4963,
+      "declaration_title": "HURRICANE ISAIAS",
+      "state": "AL",
+      "incident_type": "Hurricane",
+      "declaration_date": "2026-12-01",
+      "designated_area": "Coffee (County)",
+      "first_seen": "2026-12-03T14:45:46.222721"
+    },
+    "4963-AL-Escambia (County)": {
+      "disaster_number": 4963,
+      "declaration_title": "HURRICANE ISAIAS",
+      "state": "AL",
+      "incident_type": "Hurricane",
+      "declaration_date": "2026-12-01",
+      "designated_area": "Escambia (County)",
+      "first_seen": "2026-12-03T14:45:46.222721"
+    },
+    "4963-AL-Baldwin (County)": {
+      "disaster_number": 4963,
+      "declaration_title": "HURRICANE ISAIAS",
+      "state": "AL",
+      "incident_type": "Hurricane",
+      "declaration_date": "2026-12-01",
+      "designated_area": "Baldwin (County)",
+      "first_seen": "2026-12-03T14:45:46.222721"
+    },
+    "4958-KS-Wyandotte (County)": {
+      "disaster_number": 4958,
+      "declaration_title": "SEVERE STORMS AND STRAIGHT-LINE WINDS",
+      "state": "KS",
+      "incident_type": "Severe Storm",
+      "declaration_date": "2026-12-01",
+      "designated_area": "Wyandotte (County)",
+      "first_seen": "2026-12-03T14:45:46.222721"
+    },
+    "4963-AL-Dale (County)": {
+      "disaster_number": 4963,
+      "declaration_title": "HURRICANE ISAIAS",
+      "state": "AL",
+      "incident_type": "Hurricane",
+      "declaration_date": "2026-12-01",
+      "designated_area": "Dale (County)",
+      "first_seen": "2026-12-03T14:45:46.222721"
+    },
+    "4965-KS-Cloud (County)": {
+      "disaster_number": 4965,
+      "declaration_title": "SEVERE STORMS, STRAIGHT-LINE WINDS, TORNADOES, AND FLOODING",
+      "state": "KS",
+      "incident_type": "Severe Storm",
+      "declaration_date": "2026-12-01",
+      "designated_area": "Cloud (County)",
+      "first_seen": "2026-12-03T14:45:46.222721"
+    },
+    "4965-KS-Osborne (County)": {
+      "disaster_number": 4965,
+      "declaration_title": "SEVERE STORMS, STRAIGHT-LINE WINDS, TORNADOES, AND FLOODING",
+      "state": "KS",
+      "incident_type": "Severe Storm",
+      "declaration_date": "2026-12-01",
+      "designated_area": "Osborne (County)",
+      "first_seen": "2026-12-03T14:45:46.222721"
+    },
+    "4965-KS-Hamilton (County)": {
+      "disaster_number": 4965,
+      "declaration_title": "SEVERE STORMS, STRAIGHT-LINE WINDS, TORNADOES, AND FLOODING",
+      "state": "KS",
+      "incident_type": "Severe Storm",
+      "declaration_date": "2026-12-01",
+      "designated_area": "Hamilton (County)",
+      "first_seen": "2026-12-03T14:45:46.222721"
+    },
+    "4965-KS-Morris (County)": {
+      "disaster_number": 4965,
+      "declaration_title": "SEVERE STORMS, STRAIGHT-LINE WINDS, TORNADOES, AND FLOODING",
+      "state": "KS",
+      "incident_type": "Severe Storm",
+      "declaration_date": "2026-12-01",
+      "designated_area": "Morris (County)",
+      "first_seen": "2026-12-03T14:45:46.222721"
+    },
+    "4964-NM-Curry (County)": {
+      "disaster_number": 4964,
+      "declaration_title": "SEVERE STORMS AND FLOODING ASSOCIATED WITH HURRICANE POLO",
+      "state": "NM",
+      "incident_type": "Flood",
+      "declaration_date": "2026-12-01",
+      "designated_area": "Curry (County)",
+      "first_seen": "2026-12-03T14:45:46.222721"
+    },
+    "4964-NM-Mora (County)": {
+      "disaster_number": 4964,
+      "declaration_title": "SEVERE STORMS AND FLOODING ASSOCIATED WITH HURRICANE POLO",
+      "state": "NM",
+      "incident_type": "Flood",
+      "declaration_date": "2026-12-01",
+      "designated_area": "Mora (County)",
+      "first_seen": "2026-12-03T14:45:46.222721"
+    },
+    "4963-AL-Covington (County)": {
+      "disaster_number": 4963,
+      "declaration_title": "HURRICANE ISAIAS",
+      "state": "AL",
+      "incident_type": "Hurricane",
+      "declaration_date": "2026-12-01",
+      "designated_area": "Covington (County)",
+      "first_seen": "2026-12-03T14:45:46.222721"
+    },
+    "4963-AL-Clarke (County)": {
+      "disaster_number": 4963,
+      "declaration_title": "HURRICANE ISAIAS",
+      "state": "AL",
+      "incident_type": "Hurricane",
+      "declaration_date": "2026-12-01",
+      "designated_area": "Clarke (County)",
+      "first_seen": "2026-12-03T14:45:46.222721"
+    },
+    "4964-NM-Laguna Pueblo (Indian Reservation)": {
+      "disaster_number": 4964,
+      "declaration_title": "SEVERE STORMS AND FLOODING ASSOCIATED WITH HURRICANE POLO",
+      "state": "NM",
+      "incident_type": "Flood",
+      "declaration_date": "2026-12-01",
+      "designated_area": "Laguna Pueblo (Indian Reservation)",
+      "first_seen": "2026-12-03T14:45:46.222721"
+    },
+    "4965-KS-Greeley (County)": {
+      "disaster_number": 4965,
+      "declaration_title": "SEVERE STORMS, STRAIGHT-LINE WINDS, TORNADOES, AND FLOODING",
+      "state": "KS",
+      "incident_type": "Severe Storm",
+      "declaration_date": "2026-12-01",
+      "designated_area": "Greeley (County)",
+      "first_seen": "2026-12-03T14:45:46.222721"
+    },
+    "4964-NM-Socorro (County)": {
+      "disaster_number": 4964,
+      "declaration_title": "SEVERE STORMS AND FLOODING ASSOCIATED WITH HURRICANE POLO",
+      "state": "NM",
+      "incident_type": "Flood",
+      "declaration_date": "2026-12-01",
+      "designated_area": "Socorro (County)",
+      "first_seen": "2026-12-03T14:45:46.222721"
+    },
+    "4964-NM-Otero (County)": {
+      "disaster_number": 4964,
+      "declaration_title": "SEVERE STORMS AND FLOODING ASSOCIATED WITH HURRICANE POLO",
+      "state": "NM",
+      "incident_type": "Flood",
+      "declaration_date": "2026-12-01",
+      "designated_area": "Otero (County)",
+      "first_seen": "2026-12-03T14:45:46.222721"
+    },
+    "4964-NM-Pueblo of Acoma": {
+      "disaster_number": 4964,
+      "declaration_title": "SEVERE STORMS AND FLOODING ASSOCIATED WITH HURRICANE POLO",
+      "state": "NM",
+      "incident_type": "Flood",
+      "declaration_date": "2026-12-01",
+      "designated_area": "Pueblo of Acoma",
+      "first_seen": "2026-12-03T14:45:46.222721"
+    },
+    "4963-AL-Crenshaw (County)": {
+      "disaster_number": 4963,
+      "declaration_title": "HURRICANE ISAIAS",
+      "state": "AL",
+      "incident_type": "Hurricane",
+      "declaration_date": "2026-12-01",
+      "designated_area": "Crenshaw (County)",
+      "first_seen": "2026-12-03T14:45:46.222721"
+    },
+    "4965-KS-Lincoln (County)": {
+      "disaster_number": 4965,
+      "declaration_title": "SEVERE STORMS, STRAIGHT-LINE WINDS, TORNADOES, AND FLOODING",
+      "state": "KS",
+      "incident_type": "Severe Storm",
+      "declaration_date": "2026-12-01",
+      "designated_area": "Lincoln (County)",
+      "first_seen": "2026-12-03T14:45:46.222721"
+    },
+    "4965-KS-Jewell (County)": {
+      "disaster_number": 4965,
+      "declaration_title": "SEVERE STORMS, STRAIGHT-LINE WINDS, TORNADOES, AND FLOODING",
+      "state": "KS",
+      "incident_type": "Severe Storm",
+      "declaration_date": "2026-12-01",
+      "designated_area": "Jewell (County)",
+      "first_seen": "2026-12-03T14:45:46.222721"
+    },
+    "4965-KS-Marshall (County)": {
+      "disaster_number": 4965,
+      "declaration_title": "SEVERE STORMS, STRAIGHT-LINE WINDS, TORNADOES, AND FLOODING",
+      "state": "KS",
+      "incident_type": "Severe Storm",
+      "declaration_date": "2026-12-01",
+      "designated_area": "Marshall (County)",
+      "first_seen": "2026-12-03T14:45:46.222721"
+    },
+    "4965-KS-Wabaunsee (County)": {
+      "disaster_number": 4965,
+      "declaration_title": "SEVERE STORMS, STRAIGHT-LINE WINDS, TORNADOES, AND FLOODING",
+      "state": "KS",
+      "incident_type": "Severe Storm",
+      "declaration_date": "2026-12-01",
+      "designated_area": "Wabaunsee (County)",
+      "first_seen": "2026-12-03T14:45:46.222721"
+    },
+    "4965-KS-Ford (County)": {
+      "disaster_number": 4965,
+      "declaration_title": "SEVERE STORMS, STRAIGHT-LINE WINDS, TORNADOES, AND FLOODING",
+      "state": "KS",
+      "incident_type": "Severe Storm",
+      "declaration_date": "2026-12-01",
+      "designated_area": "Ford (County)",
+      "first_seen": "2026-12-03T14:45:46.222721"
+    },
+    "4965-KS-Pottawatomie (County)": {
+      "disaster_number": 4965,
+      "declaration_title": "SEVERE STORMS, STRAIGHT-LINE WINDS, TORNADOES, AND FLOODING",
+      "state": "KS",
+      "incident_type": "Severe Storm",
+      "declaration_date": "2026-12-01",
+      "designated_area": "Pottawatomie (County)",
+      "first_seen": "2026-12-03T14:45:46.222721"
+    },
+    "4963-AL-Conecuh (County)": {
+      "disaster_number": 4963,
+      "declaration_title": "HURRICANE ISAIAS",
+      "state": "AL",
+      "incident_type": "Hurricane",
+      "declaration_date": "2026-12-01",
+      "designated_area": "Conecuh (County)",
+      "first_seen": "2026-12-03T14:45:46.222721"
+    },
+    "4964-NM-Dona Ana (County)": {
+      "disaster_number": 4964,
+      "declaration_title": "SEVERE STORMS AND FLOODING ASSOCIATED WITH HURRICANE POLO",
+      "state": "NM",
+      "incident_type": "Flood",
+      "declaration_date": "2026-12-01",
+      "designated_area": "Dona Ana (County)",
+      "first_seen": "2026-12-03T14:45:46.222721"
+    },
+    "4963-AL-Monroe (County)": {
+      "disaster_number": 4963,
+      "declaration_title": "HURRICANE ISAIAS",
+      "state": "AL",
+      "incident_type": "Hurricane",
+      "declaration_date": "2026-12-01",
+      "designated_area": "Monroe (County)",
+      "first_seen": "2026-12-03T14:45:46.222721"
+    },
+    "4960-SD-Rosebud Indian Reservation": {
+      "disaster_number": 4960,
+      "declaration_title": "SEVERE STORM AND STRAIGHT-LINE WINDS",
+      "state": "SD",
+      "incident_type": "Severe Storm",
+      "declaration_date": "2026-12-01",
+      "designated_area": "Rosebud Indian Reservation",
+      "first_seen": "2026-12-03T14:45:46.222721"
+    },
+    "4964-NM-Valencia (County)": {
+      "disaster_number": 4964,
+      "declaration_title": "SEVERE STORMS AND FLOODING ASSOCIATED WITH HURRICANE POLO",
+      "state": "NM",
+      "incident_type": "Flood",
+      "declaration_date": "2026-12-01",
+      "designated_area": "Valencia (County)",
+      "first_seen": "2026-12-03T14:45:46.222721"
+    },
+    "4964-NM-Mescalero Tribe": {
+      "disaster_number": 4964,
+      "declaration_title": "SEVERE STORMS AND FLOODING ASSOCIATED WITH HURRICANE POLO",
+      "state": "NM",
+      "incident_type": "Flood",
+      "declaration_date": "2026-12-01",
+      "designated_area": "Mescalero Tribe",
+      "first_seen": "2026-12-03T14:45:46.222721"
+    },
+    "4964-NM-San Juan (County)": {
+      "disaster_number": 4964,
+      "declaration_title": "SEVERE STORMS AND FLOODING ASSOCIATED WITH HURRICANE POLO",
+      "state": "NM",
+      "incident_type": "Flood",
+      "declaration_date": "2026-12-01",
+      "designated_area": "San Juan (County)",
+      "first_seen": "2026-12-03T14:45:46.222721"
+    },
+    "4964-NM-Catron (County)": {
+      "disaster_number": 4964,
+      "declaration_title": "SEVERE STORMS AND FLOODING ASSOCIATED WITH HURRICANE POLO",
+      "state": "NM",
+      "incident_type": "Flood",
+      "declaration_date": "2026-12-01",
+      "designated_area": "Catron (County)",
+      "first_seen": "2026-12-03T14:45:46.222721"
+    },
+    "4963-AL-Wilcox (County)": {
+      "disaster_number": 4963,
+      "declaration_title": "HURRICANE ISAIAS",
+      "state": "AL",
+      "incident_type": "Hurricane",
+      "declaration_date": "2026-12-01",
+      "designated_area": "Wilcox (County)",
+      "first_seen": "2026-12-03T14:45:46.222721"
+    },
+    "4964-NM-Lincoln (County)": {
+      "disaster_number": 4964,
+      "declaration_title": "SEVERE STORMS AND FLOODING ASSOCIATED WITH HURRICANE POLO",
+      "state": "NM",
+      "incident_type": "Flood",
+      "declaration_date": "2026-12-01",
+      "designated_area": "Lincoln (County)",
+      "first_seen": "2026-12-03T14:45:46.222721"
+    },
+    "4963-AL-Butler (County)": {
+      "disaster_number": 4963,
+      "declaration_title": "HURRICANE ISAIAS",
+      "state": "AL",
+      "incident_type": "Hurricane",
+      "declaration_date": "2026-12-01",
+      "designated_area": "Butler (County)",
+      "first_seen": "2026-12-03T14:45:46.222721"
+    },
+    "4963-AL-Lowndes (County)": {
+      "disaster_number": 4963,
+      "declaration_title": "HURRICANE ISAIAS",
+      "state": "AL",
+      "incident_type": "Hurricane",
+      "declaration_date": "2026-12-01",
+      "designated_area": "Lowndes (County)",
+      "first_seen": "2026-12-03T14:45:46.222721"
+    },
+    "4963-AL-Barbour (County)": {
+      "disaster_number": 4963,
+      "declaration_title": "HURRICANE ISAIAS",
+      "state": "AL",
+      "incident_type": "Hurricane",
+      "declaration_date": "2026-12-01",
+      "designated_area": "Barbour (County)",
+      "first_seen": "2026-12-03T14:45:46.222721"
+    },
+    "4964-NM-Rio Arriba (County)": {
+      "disaster_number": 4964,
+      "declaration_title": "SEVERE STORMS AND FLOODING ASSOCIATED WITH HURRICANE POLO",
+      "state": "NM",
+      "incident_type": "Flood",
+      "declaration_date": "2026-12-01",
+      "designated_area": "Rio Arriba (County)",
+      "first_seen": "2026-12-03T14:45:46.222721"
+    },
+    "4963-AL-Marengo (County)": {
+      "disaster_number": 4963,
+      "declaration_title": "HURRICANE ISAIAS",
+      "state": "AL",
+      "incident_type": "Hurricane",
+      "declaration_date": "2026-12-01",
+      "designated_area": "Marengo (County)",
+      "first_seen": "2026-12-03T14:45:46.222721"
+    },
+    "4964-NM-Luna (County)": {
+      "disaster_number": 4964,
+      "declaration_title": "SEVERE STORMS AND FLOODING ASSOCIATED WITH HURRICANE POLO",
+      "state": "NM",
+      "incident_type": "Flood",
+      "declaration_date": "2026-12-01",
+      "designated_area": "Luna (County)",
+      "first_seen": "2026-12-03T14:45:46.222721"
+    },
+    "4963-AL-Choctaw (County)": {
+      "disaster_number": 4963,
+      "declaration_title": "HURRICANE ISAIAS",
+      "state": "AL",
+      "incident_type": "Hurricane",
+      "declaration_date": "2026-12-01",
+      "designated_area": "Choctaw (County)",
+      "first_seen": "2026-12-03T14:45:46.222721"
+    },
+    "4964-NM-San Miguel (County)": {
+      "disaster_number": 4964,
+      "declaration_title": "SEVERE STORMS AND FLOODING ASSOCIATED WITH HURRICANE POLO",
+      "state": "NM",
+      "incident_type": "Flood",
+      "declaration_date": "2026-12-01",
+      "designated_area": "San Miguel (County)",
+      "first_seen": "2026-12-03T14:45:46.222721"
+    },
+    "4964-NM-Hidalgo (County)": {
+      "disaster_number": 4964,
+      "declaration_title": "SEVERE STORMS AND FLOODING ASSOCIATED WITH HURRICANE POLO",
+      "state": "NM",
+      "incident_type": "Flood",
+      "declaration_date": "2026-12-01",
+      "designated_area": "Hidalgo (County)",
+      "first_seen": "2026-12-03T14:45:46.222721"
+    },
+    "4964-NM-Sierra (County)": {
+      "disaster_number": 4964,
+      "declaration_title": "SEVERE STORMS AND FLOODING ASSOCIATED WITH HURRICANE POLO",
+      "state": "NM",
+      "incident_type": "Flood",
+      "declaration_date": "2026-12-01",
+      "designated_area": "Sierra (County)",
+      "first_seen": "2026-12-03T14:45:46.222721"
+    },
+    "4963-AL-Washington (County)": {
+      "disaster_number": 4963,
+      "declaration_title": "HURRICANE ISAIAS",
+      "state": "AL",
+      "incident_type": "Hurricane",
+      "declaration_date": "2026-12-01",
+      "designated_area": "Washington (County)",
+      "first_seen": "2026-12-03T14:45:46.222721"
+    },
+    "4963-AL-Pike (County)": {
+      "disaster_number": 4963,
+      "declaration_title": "HURRICANE ISAIAS",
+      "state": "AL",
+      "incident_type": "Hurricane",
+      "declaration_date": "2026-12-01",
+      "designated_area": "Pike (County)",
+      "first_seen": "2026-12-03T14:45:46.222721"
+    },
+    "4963-AL-Geneva (County)": {
+      "disaster_number": 4963,
+      "declaration_title": "HURRICANE ISAIAS",
+      "state": "AL",
+      "incident_type": "Hurricane",
+      "declaration_date": "2026-12-01",
+      "designated_area": "Geneva (County)",
+      "first_seen": "2026-12-03T14:45:46.222721"
+    },
+    "4966-CO-Archuleta (County)": {
+      "disaster_number": 4966,
+      "declaration_title": "SEVERE STORMS, FLOODING, LANDSLIDES, AND MUDSLIDES",
+      "state": "CO",
+      "incident_type": "Flood",
+      "declaration_date": "2026-12-01",
+      "designated_area": "Archuleta (County)",
+      "first_seen": "2026-12-03T14:45:46.222721"
+    },
+    "4963-AL-Perry (County)": {
+      "disaster_number": 4963,
+      "declaration_title": "HURRICANE ISAIAS",
+      "state": "AL",
+      "incident_type": "Hurricane",
+      "declaration_date": "2026-12-01",
+      "designated_area": "Perry (County)",
+      "first_seen": "2026-12-03T14:45:46.222721"
+    },
+    "4966-CO-Rio Grande (County)": {
+      "disaster_number": 4966,
+      "declaration_title": "SEVERE STORMS, FLOODING, LANDSLIDES, AND MUDSLIDES",
+      "state": "CO",
+      "incident_type": "Flood",
+      "declaration_date": "2026-12-01",
+      "designated_area": "Rio Grande (County)",
+      "first_seen": "2026-12-03T14:45:46.222721"
+    },
+    "4963-AL-Sumter (County)": {
+      "disaster_number": 4963,
+      "declaration_title": "HURRICANE ISAIAS",
+      "state": "AL",
+      "incident_type": "Hurricane",
+      "declaration_date": "2026-12-01",
+      "designated_area": "Sumter (County)",
+      "first_seen": "2026-12-03T14:45:46.222721"
     }
   },
   "watchlist_bills": {
