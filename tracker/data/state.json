@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-03T14:45:50.860393",
+  "last_run": "2026-12-04T20:31:07.923172",
   "bills": {
     "119-hr-187": {
       "bill_id": "119-hr-187",
@@ -6757,6 +6757,62 @@
       "doc_type": "Notice",
       "publication_date": "2026-12-03",
       "first_seen": "2026-12-03T14:45:14.296618"
+    },
+    "2026-24693": {
+      "document_number": "2026-24693",
+      "title": "New Source Performance Standards Review for Stationary Combustion Turbines and Stationary Gas Turbines: Final Action",
+      "doc_type": "Rule",
+      "publication_date": "2026-12-04",
+      "first_seen": "2026-12-04T20:30:16.866128"
+    },
+    "2026-24692": {
+      "document_number": "2026-24692",
+      "title": "Air Plan Approval; District of Columbia; Enhanced Vehicle Emission Inspection and Maintenance (I/M) Program Revision and Basic I/M Program Certification for Moderate Nonattainment Areas Under the 2015 Ozone NAAQS; Extension of Comment Period; Correction",
+      "doc_type": "Proposed Rule",
+      "publication_date": "2026-12-04",
+      "first_seen": "2026-12-04T20:30:16.866128"
+    },
+    "2026-24691": {
+      "document_number": "2026-24691",
+      "title": "Air Quality Plan; California; Mojave Desert Air Quality Management District; Graphic Arts and Paper, Film, Foil, and Fabric Coatings",
+      "doc_type": "Proposed Rule",
+      "publication_date": "2026-12-04",
+      "first_seen": "2026-12-04T20:30:16.866128"
+    },
+    "2026-24690": {
+      "document_number": "2026-24690",
+      "title": "Air Plan Approval; Illinois; Redesignation of the Illinois Portion of the St. Louis, MO-IL Area to Attainment of the 2015 Ozone Standards",
+      "doc_type": "Proposed Rule",
+      "publication_date": "2026-12-04",
+      "first_seen": "2026-12-04T20:30:16.866128"
+    },
+    "2026-24689": {
+      "document_number": "2026-24689",
+      "title": "Air Plan Approval; Missouri; Redesignation of the Missouri portion of the St. Louis, MO-IL Area to Attainment of the 2015 Ozone Standards",
+      "doc_type": "Proposed Rule",
+      "publication_date": "2026-12-04",
+      "first_seen": "2026-12-04T20:30:16.866128"
+    },
+    "2026-24637": {
+      "document_number": "2026-24637",
+      "title": "Environmental Impact Statements; Notice of Availability",
+      "doc_type": "Notice",
+      "publication_date": "2026-12-04",
+      "first_seen": "2026-12-04T20:30:16.866128"
+    },
+    "2026-24610": {
+      "document_number": "2026-24610",
+      "title": "Updating the Water Quality Certification Regulations",
+      "doc_type": "Rule",
+      "publication_date": "2026-12-04",
+      "first_seen": "2026-12-04T20:30:16.866128"
+    },
+    "2026-24609": {
+      "document_number": "2026-24609",
+      "title": "Water Quality Standards To Protect Human Health in Florida",
+      "doc_type": "Rule",
+      "publication_date": "2026-12-04",
+      "first_seen": "2026-12-04T20:30:16.866128"
     }
   },
   "committee_items": {
