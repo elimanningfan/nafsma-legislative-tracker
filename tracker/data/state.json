@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-04T20:31:07.923172",
+  "last_run": "2026-12-08T02:06:34.997723",
   "bills": {
     "119-hr-187": {
       "bill_id": "119-hr-187",
@@ -6813,6 +6813,62 @@
       "doc_type": "Rule",
       "publication_date": "2026-12-04",
       "first_seen": "2026-12-04T20:30:16.866128"
+    },
+    "2026-24778": {
+      "document_number": "2026-24778",
+      "title": "Additional Reconsideration Standards of Performance for New, Reconstructed, and Modified Sources and Emissions Guidelines for Existing Sources: Oil and Natural Gas Sector Climate Review; Extension of Comment Period",
+      "doc_type": "Proposed Rule",
+      "publication_date": "2026-12-07",
+      "first_seen": "2026-12-08T02:06:19.494913"
+    },
+    "2026-24731": {
+      "document_number": "2026-24731",
+      "title": "Kentucky; Approval of State Plans for Designated Facilities and Pollutants; Control of Emissions From Existing Municipal Solid Waste Landfills",
+      "doc_type": "Rule",
+      "publication_date": "2026-12-07",
+      "first_seen": "2026-12-08T02:06:19.494913"
+    },
+    "2026-24726": {
+      "document_number": "2026-24726",
+      "title": "Certain Existing Chemicals; Request To Submit Unpublished Health and Safety Data Under the Toxic Substances Control ACT (TSCA); Revision to Regulation",
+      "doc_type": "Proposed Rule",
+      "publication_date": "2026-12-07",
+      "first_seen": "2026-12-08T02:06:19.494913"
+    },
+    "2026-24725": {
+      "document_number": "2026-24725",
+      "title": "Agency Information Collection Activities; Proposed Information Collection Request; Comment Request; Public Water System Supervision Program (Renewal)",
+      "doc_type": "Notice",
+      "publication_date": "2026-12-07",
+      "first_seen": "2026-12-08T02:06:19.494913"
+    },
+    "2026-24721": {
+      "document_number": "2026-24721",
+      "title": "Agency Information Collection Activities; Proposed Information Collection Request; Comment Request; On-Highway Motorcycle Certification and Compliance Program (Renewal)",
+      "doc_type": "Notice",
+      "publication_date": "2026-12-07",
+      "first_seen": "2026-12-08T02:06:19.494913"
+    },
+    "2026-24687": {
+      "document_number": "2026-24687",
+      "title": "Agency Information Collection Activities; Proposed Information Collection Request; Comment Request; Environmental Education Local Grants Progress Report Form",
+      "doc_type": "Notice",
+      "publication_date": "2026-12-07",
+      "first_seen": "2026-12-08T02:06:19.494913"
+    },
+    "2026-24684": {
+      "document_number": "2026-24684",
+      "title": "Senior Executive Service Performance Review Board; Membership",
+      "doc_type": "Notice",
+      "publication_date": "2026-12-07",
+      "first_seen": "2026-12-08T02:06:19.494913"
+    },
+    "2026-24780": {
+      "document_number": "2026-24780",
+      "title": "Restricted Area: Fort McNair",
+      "doc_type": "Proposed Rule",
+      "publication_date": "2026-12-07",
+      "first_seen": "2026-12-08T02:06:19.494913"
     }
   },
   "committee_items": {
@@ -12612,6 +12668,33 @@
       "declaration_date": "2026-12-01",
       "designated_area": "Sumter (County)",
       "first_seen": "2026-12-03T14:45:46.222721"
+    },
+    "4967-NJ-Atlantic (County)": {
+      "disaster_number": 4967,
+      "declaration_title": "SEVERE STORMS",
+      "state": "NJ",
+      "incident_type": "Coastal Storm",
+      "declaration_date": "2026-12-02",
+      "designated_area": "Atlantic (County)",
+      "first_seen": "2026-12-08T02:06:29.825455"
+    },
+    "4967-NJ-Cape May (County)": {
+      "disaster_number": 4967,
+      "declaration_title": "SEVERE STORMS",
+      "state": "NJ",
+      "incident_type": "Coastal Storm",
+      "declaration_date": "2026-12-02",
+      "designated_area": "Cape May (County)",
+      "first_seen": "2026-12-08T02:06:29.825455"
+    },
+    "4967-NJ-Monmouth (County)": {
+      "disaster_number": 4967,
+      "declaration_title": "SEVERE STORMS",
+      "state": "NJ",
+      "incident_type": "Coastal Storm",
+      "declaration_date": "2026-12-02",
+      "designated_area": "Monmouth (County)",
+      "first_seen": "2026-12-08T02:06:29.825455"
     }
   },
   "watchlist_bills": {
