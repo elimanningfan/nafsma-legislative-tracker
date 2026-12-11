@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-10T02:39:02.648311",
+  "last_run": "2026-12-11T05:33:11.146555",
   "bills": {
     "119-hr-187": {
       "bill_id": "119-hr-187",
@@ -6890,6 +6890,13 @@
       "doc_type": "Rule",
       "publication_date": "2026-12-09",
       "first_seen": "2026-12-10T02:38:38.871323"
+    },
+    "2026-25033": {
+      "document_number": "2026-25033",
+      "title": "Nebraska: Approval of State Coal Combustion Residuals Permit Program",
+      "doc_type": "Proposed Rule",
+      "publication_date": "2026-12-10",
+      "first_seen": "2026-12-11T05:32:45.764731"
     }
   },
   "committee_items": {
@@ -7584,6 +7591,15 @@
       "title": "An oversight hearing to examine the Prudential regulators.",
       "date": "2026-12-15",
       "first_seen": "2026-12-10T02:38:59.425311"
+    },
+    "119582": {
+      "event_id": "119582",
+      "committee_code": "hspw00",
+      "committee_name": "House Transportation & Infrastructure",
+      "meeting_type": "Markup",
+      "title": "H.R. 11242, the Coast Guard Support and Marine Safety Improvement Act of 2026",
+      "date": "2026-12-10",
+      "first_seen": "2026-12-11T05:33:06.947588"
     }
   },
   "disaster_declarations": {
@@ -12786,10 +12802,10 @@
       "bill_id": "119-s-2245",
       "title": "Digital Coast Reauthorization Act (Senate)",
       "category": "high_priority",
-      "last_action": "Held at the desk.",
-      "last_action_date": "2026-03-03",
+      "last_action": "Motion to reconsider laid on the table Agreed to without objection.",
+      "last_action_date": "2026-12-09",
       "first_seen": "2026-01-23T13:02:16.355438",
-      "last_updated": "2026-03-04T13:06:26.654811"
+      "last_updated": "2026-12-11T05:33:10.850851"
     },
     "119-hr-573": {
       "bill_id": "119-hr-573",
