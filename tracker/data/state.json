@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-15T09:46:34.136114",
+  "last_run": "2026-12-16T05:44:07.543986",
   "bills": {
     "119-hr-187": {
       "bill_id": "119-hr-187",
@@ -7677,6 +7677,15 @@
       "title": "H.R. 11242, the Coast Guard Support and Marine Safety Improvement Act of 2026",
       "date": "2026-12-10",
       "first_seen": "2026-12-11T05:33:06.947588"
+    },
+    "119579": {
+      "event_id": "119579",
+      "committee_code": "hspw00",
+      "committee_name": "House Transportation & Infrastructure",
+      "meeting_type": "Hearing",
+      "title": "\"Industry Perspectives: Congress's Efforts to Improve Aviation\"",
+      "date": "2026-12-15",
+      "first_seen": "2026-12-16T05:43:50.218176"
     }
   },
   "disaster_declarations": {
@@ -13520,6 +13529,42 @@
       "declaration_date": "2026-10-27",
       "designated_area": "Bay County",
       "first_seen": "2026-12-15T09:46:30.724832"
+    },
+    "4955-FL-Wakulla County": {
+      "disaster_number": 4955,
+      "declaration_title": "HURRICANE ISAIAS",
+      "state": "FL",
+      "incident_type": "Hurricane",
+      "declaration_date": "2026-10-27",
+      "designated_area": "Wakulla County",
+      "first_seen": "2026-12-16T05:43:54.118501"
+    },
+    "4955-FL-Franklin County": {
+      "disaster_number": 4955,
+      "declaration_title": "HURRICANE ISAIAS",
+      "state": "FL",
+      "incident_type": "Hurricane",
+      "declaration_date": "2026-10-27",
+      "designated_area": "Franklin County",
+      "first_seen": "2026-12-16T05:43:54.118501"
+    },
+    "4955-FL-Liberty County": {
+      "disaster_number": 4955,
+      "declaration_title": "HURRICANE ISAIAS",
+      "state": "FL",
+      "incident_type": "Hurricane",
+      "declaration_date": "2026-10-27",
+      "designated_area": "Liberty County",
+      "first_seen": "2026-12-16T05:43:54.118501"
+    },
+    "4955-FL-Escambia County": {
+      "disaster_number": 4955,
+      "declaration_title": "HURRICANE ISAIAS",
+      "state": "FL",
+      "incident_type": "Hurricane",
+      "declaration_date": "2026-10-27",
+      "designated_area": "Escambia County",
+      "first_seen": "2026-12-16T05:43:54.118501"
     }
   },
   "watchlist_bills": {
