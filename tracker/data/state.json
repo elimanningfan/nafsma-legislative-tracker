@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-16T20:53:49.737325",
+  "last_run": "2026-12-17T17:47:19.182180",
   "bills": {
     "119-hr-187": {
       "bill_id": "119-hr-187",
@@ -6995,6 +6995,48 @@
       "doc_type": "Notice",
       "publication_date": "2026-12-16",
       "first_seen": "2026-12-16T20:53:34.641394"
+    },
+    "2026-25697": {
+      "document_number": "2026-25697",
+      "title": "Clean Air Act Tribal Minor New Source Review Permit Issued to Navajo Transitional Energy Company, LLC, for the NTEC Energy Generation Plant, LLC",
+      "doc_type": "Notice",
+      "publication_date": "2026-12-17",
+      "first_seen": "2026-12-17T17:47:08.477762"
+    },
+    "2026-25693": {
+      "document_number": "2026-25693",
+      "title": "Release of Draft Policy Assessment in the Review of the Lead National Ambient Air Quality Standards; Extension of Comment Period",
+      "doc_type": "Notice",
+      "publication_date": "2026-12-17",
+      "first_seen": "2026-12-17T17:47:08.477762"
+    },
+    "2026-25691": {
+      "document_number": "2026-25691",
+      "title": "Nevada: Codification and Incorporation by Reference of Approved Underground Storage Tank Program; Withdrawal",
+      "doc_type": "Rule",
+      "publication_date": "2026-12-17",
+      "first_seen": "2026-12-17T17:47:08.477762"
+    },
+    "2026-25688": {
+      "document_number": "2026-25688",
+      "title": "Partial Approval and Partial Disapproval of Air Quality State Implementation Plans; Arizona; Prevention of Significant Deterioration Infrastructure Requirements for the 2012 Fine Particulate Matter National Ambient Air Quality Standard",
+      "doc_type": "Rule",
+      "publication_date": "2026-12-17",
+      "first_seen": "2026-12-17T17:47:08.477762"
+    },
+    "2026-25677": {
+      "document_number": "2026-25677",
+      "title": "Agency Information Collection Activities; Proposed Information Collection Request; Comment Request; Treatment of Indian Tribes in a Similar Manner as States for Purposes of Section 303(d) of the Clean Water Act (Renewal)",
+      "doc_type": "Notice",
+      "publication_date": "2026-12-17",
+      "first_seen": "2026-12-17T17:47:08.477762"
+    },
+    "2026-25636": {
+      "document_number": "2026-25636",
+      "title": "Arizona: Approval of State Coal Combustion Residuals Permit Program",
+      "doc_type": "Proposed Rule",
+      "publication_date": "2026-12-17",
+      "first_seen": "2026-12-17T17:47:08.477762"
     }
   },
   "committee_items": {
@@ -13586,6 +13628,15 @@
       "declaration_date": "2026-10-27",
       "designated_area": "Escambia County",
       "first_seen": "2026-12-16T05:43:54.118501"
+    },
+    "4955-FL-Okaloosa County": {
+      "disaster_number": 4955,
+      "declaration_title": "HURRICANE ISAIAS",
+      "state": "FL",
+      "incident_type": "Hurricane",
+      "declaration_date": "2026-10-27",
+      "designated_area": "Okaloosa County",
+      "first_seen": "2026-12-17T17:47:17.191905"
     }
   },
   "watchlist_bills": {
