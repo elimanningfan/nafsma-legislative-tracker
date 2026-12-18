@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-17T17:47:19.182180",
+  "last_run": "2026-12-18T17:32:32.863665",
   "bills": {
     "119-hr-187": {
       "bill_id": "119-hr-187",
@@ -7037,6 +7037,34 @@
       "doc_type": "Proposed Rule",
       "publication_date": "2026-12-17",
       "first_seen": "2026-12-17T17:47:08.477762"
+    },
+    "2026-25823": {
+      "document_number": "2026-25823",
+      "title": "Hazardous Waste Management System; Identification and Listing of Hazardous Waste",
+      "doc_type": "Rule",
+      "publication_date": "2026-12-18",
+      "first_seen": "2026-12-18T17:30:25.915020"
+    },
+    "2026-25798": {
+      "document_number": "2026-25798",
+      "title": "Environmental Impact Statements; Notice of Availability",
+      "doc_type": "Notice",
+      "publication_date": "2026-12-18",
+      "first_seen": "2026-12-18T17:30:25.915020"
+    },
+    "2026-25789": {
+      "document_number": "2026-25789",
+      "title": "2026 Waste Isolation Pilot Plant Compliance Recertification Application Review",
+      "doc_type": "Notice",
+      "publication_date": "2026-12-18",
+      "first_seen": "2026-12-18T17:30:25.915020"
+    },
+    "2026-25784": {
+      "document_number": "2026-25784",
+      "title": "Interstate Transport Plan Review for the 2015 Ozone NAAQS",
+      "doc_type": "Rule",
+      "publication_date": "2026-12-18",
+      "first_seen": "2026-12-18T17:30:25.915020"
     }
   },
   "committee_items": {
