@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-18T17:32:32.863665",
+  "last_run": "2026-12-21T20:55:49.774045",
   "bills": {
     "119-hr-187": {
       "bill_id": "119-hr-187",
@@ -28,10 +28,10 @@
     "119-hr-152": {
       "bill_id": "119-hr-152",
       "title": "Federal Disaster Assistance Coordination Act",
-      "last_action": "Received in the Senate and Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
-      "last_action_date": "2025-01-14",
+      "last_action": "Presented to President.",
+      "last_action_date": "2026-12-18",
       "first_seen": "2026-01-23T13:01:32.490203",
-      "last_updated": "2026-01-23T13:01:32.490203"
+      "last_updated": "2026-12-21T20:55:05.367192"
     },
     "119-hr-132": {
       "bill_id": "119-hr-132",
@@ -13665,6 +13665,15 @@
       "declaration_date": "2026-10-27",
       "designated_area": "Okaloosa County",
       "first_seen": "2026-12-17T17:47:17.191905"
+    },
+    "4955-FL-Jackson County": {
+      "disaster_number": 4955,
+      "declaration_title": "HURRICANE ISAIAS",
+      "state": "FL",
+      "incident_type": "Hurricane",
+      "declaration_date": "2026-10-27",
+      "designated_area": "Jackson County",
+      "first_seen": "2026-12-21T20:55:30.424665"
     }
   },
   "watchlist_bills": {
@@ -13717,10 +13726,10 @@
       "bill_id": "119-s-2245",
       "title": "Digital Coast Reauthorization Act (Senate)",
       "category": "high_priority",
-      "last_action": "Motion to reconsider laid on the table Agreed to without objection.",
-      "last_action_date": "2026-12-09",
+      "last_action": "Presented to President.",
+      "last_action_date": "2026-12-18",
       "first_seen": "2026-01-23T13:02:16.355438",
-      "last_updated": "2026-12-11T05:33:10.850851"
+      "last_updated": "2026-12-21T20:55:49.503768"
     },
     "119-hr-573": {
       "bill_id": "119-hr-573",
