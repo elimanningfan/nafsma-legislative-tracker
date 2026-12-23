@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-22T18:57:15.443715",
+  "last_run": "2026-12-23T18:51:08.915942",
   "bills": {
     "119-hr-187": {
       "bill_id": "119-hr-187",
@@ -7065,6 +7065,76 @@
       "doc_type": "Rule",
       "publication_date": "2026-12-18",
       "first_seen": "2026-12-18T17:30:25.915020"
+    },
+    "2026-26227": {
+      "document_number": "2026-26227",
+      "title": "Reconsideration of Reclassification of Areas in Illinois, Indiana, Michigan, and Wisconsin to Serious for the 2015 Ozone National Ambient Air Quality Standards",
+      "doc_type": "Proposed Rule",
+      "publication_date": "2026-12-23",
+      "first_seen": "2026-12-23T18:50:23.062710"
+    },
+    "2026-26223": {
+      "document_number": "2026-26223",
+      "title": "Air Plan Approval; Pennsylvania; Revisions to Allegheny County Article XXI Permitting Fees",
+      "doc_type": "Proposed Rule",
+      "publication_date": "2026-12-23",
+      "first_seen": "2026-12-23T18:50:23.062710"
+    },
+    "2026-26221": {
+      "document_number": "2026-26221",
+      "title": "Air Quality State Implementation Plan Approval; Arizona; Infrastructure Requirements for the 2010 Sulfur Dioxide National Ambient Air Quality Standard",
+      "doc_type": "Proposed Rule",
+      "publication_date": "2026-12-23",
+      "first_seen": "2026-12-23T18:50:23.062710"
+    },
+    "2026-26218": {
+      "document_number": "2026-26218",
+      "title": "Designation of Areas for Air Quality Planning Purposes; California; Sacramento Metro Ozone Nonattainment Area; Reclassification to Severe",
+      "doc_type": "Proposed Rule",
+      "publication_date": "2026-12-23",
+      "first_seen": "2026-12-23T18:50:23.062710"
+    },
+    "2026-26215": {
+      "document_number": "2026-26215",
+      "title": "Approval and Promulgation of State Air Quality Plans for Designated Facilities and Pollutants; Albuquerque-Bernalillo County, New Mexico; Control of Emissions From Existing Other Solid Waste Incineration Units",
+      "doc_type": "Proposed Rule",
+      "publication_date": "2026-12-23",
+      "first_seen": "2026-12-23T18:50:23.062710"
+    },
+    "2026-26200": {
+      "document_number": "2026-26200",
+      "title": "Rescinding the 2024 Rule Regarding Tribal Reserved Rights Under the Clean Water Act",
+      "doc_type": "Proposed Rule",
+      "publication_date": "2026-12-23",
+      "first_seen": "2026-12-23T18:50:23.062710"
+    },
+    "2026-26197": {
+      "document_number": "2026-26197",
+      "title": "Procedures for Chemical Risk Evaluation Under the Toxic Substances Control Act (TSCA)",
+      "doc_type": "Rule",
+      "publication_date": "2026-12-23",
+      "first_seen": "2026-12-23T18:50:23.062710"
+    },
+    "2026-26177": {
+      "document_number": "2026-26177",
+      "title": "Environmental Impact Statements; Notice of Availability",
+      "doc_type": "Notice",
+      "publication_date": "2026-12-23",
+      "first_seen": "2026-12-23T18:50:23.062710"
+    },
+    "2026-26133": {
+      "document_number": "2026-26133",
+      "title": "Extension of Tolerances for Emergency Exemptions; Multiple Chemicals",
+      "doc_type": "Rule",
+      "publication_date": "2026-12-23",
+      "first_seen": "2026-12-23T18:50:23.062710"
+    },
+    "2026-26112": {
+      "document_number": "2026-26112",
+      "title": "Trichloroethylene (TCE); Regulation Under the Toxic Substances Control Act (TSCA); Compliance Date Extensions",
+      "doc_type": "Rule",
+      "publication_date": "2026-12-23",
+      "first_seen": "2026-12-23T18:50:23.062710"
     }
   },
   "committee_items": {
@@ -13674,6 +13744,15 @@
       "declaration_date": "2026-10-27",
       "designated_area": "Jackson County",
       "first_seen": "2026-12-21T20:55:30.424665"
+    },
+    "4963-AL-Mobile County": {
+      "disaster_number": 4963,
+      "declaration_title": "HURRICANE ISAIAS",
+      "state": "AL",
+      "incident_type": "Hurricane",
+      "declaration_date": "2026-12-01",
+      "designated_area": "Mobile County",
+      "first_seen": "2026-12-23T18:50:51.077730"
     }
   },
   "watchlist_bills": {
