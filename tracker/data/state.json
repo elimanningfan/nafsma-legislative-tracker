@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-25T18:30:27.117031",
+  "last_run": "2026-12-28T22:09:31.191869",
   "bills": {
     "119-hr-187": {
       "bill_id": "119-hr-187",
@@ -7135,6 +7135,111 @@
       "doc_type": "Rule",
       "publication_date": "2026-12-23",
       "first_seen": "2026-12-23T18:50:23.062710"
+    },
+    "2026-26362": {
+      "document_number": "2026-26362",
+      "title": "Agency Information Collection Activities: Proposed Collection; Comment Request; Disaster Assistance Registration",
+      "doc_type": "Notice",
+      "publication_date": "2026-12-28",
+      "first_seen": "2026-12-28T22:08:50.969779"
+    },
+    "2026-26314": {
+      "document_number": "2026-26314",
+      "title": "Agency Information Collection Activities: Proposed Collection; Comment Request; Direct Housing Assistance Forms",
+      "doc_type": "Notice",
+      "publication_date": "2026-12-28",
+      "first_seen": "2026-12-28T22:08:50.969779"
+    },
+    "2026-26323": {
+      "document_number": "2026-26323",
+      "title": "Alabama: Approval of State Coal Combustion Residuals Permit Program",
+      "doc_type": "Rule",
+      "publication_date": "2026-12-28",
+      "first_seen": "2026-12-28T22:08:50.969779"
+    },
+    "2026-26300": {
+      "document_number": "2026-26300",
+      "title": "Agency Information Collection Activities; Submission to the Office of Management and Budget for Review and Approval; Comment Request; Underground Injection Control (UIC) Program (Renewal)",
+      "doc_type": "Notice",
+      "publication_date": "2026-12-28",
+      "first_seen": "2026-12-28T22:08:50.969779"
+    },
+    "2026-26293": {
+      "document_number": "2026-26293",
+      "title": "Approval and Promulgation of State Air Quality Plans for Designated Facilities and Pollutants; District of Columbia; Negative Declaration for Existing Other Solid Waste Incinerators",
+      "doc_type": "Rule",
+      "publication_date": "2026-12-28",
+      "first_seen": "2026-12-28T22:08:50.969779"
+    },
+    "2026-26292": {
+      "document_number": "2026-26292",
+      "title": "Approval and Promulgation of State Air Quality Plans for Designated Facilities and Pollutants; Maryland; Negative Declaration for Existing Other Solid Waste Incinerators",
+      "doc_type": "Rule",
+      "publication_date": "2026-12-28",
+      "first_seen": "2026-12-28T22:08:50.969779"
+    },
+    "2026-26289": {
+      "document_number": "2026-26289",
+      "title": "Air Plan Approval; Pennsylvania; Redesignation of the Warren County Nonattainment Area to Attainment and Approval of the Area's Maintenance Plan for the 2010 1-Hour Primary Sulfur Dioxide National Ambient Air Quality Standard",
+      "doc_type": "Rule",
+      "publication_date": "2026-12-28",
+      "first_seen": "2026-12-28T22:08:50.969779"
+    },
+    "2026-26288": {
+      "document_number": "2026-26288",
+      "title": "Approval and Promulgation of Air Quality Implementation Plans; Oklahoma; Regional Haze State Implementation Plan for the Second Implementation Period",
+      "doc_type": "Rule",
+      "publication_date": "2026-12-28",
+      "first_seen": "2026-12-28T22:08:50.969779"
+    },
+    "2026-26284": {
+      "document_number": "2026-26284",
+      "title": "Agency Information Collection Activities; Proposed Information Collection Request; Comment Request; Prevention of Significant Deterioration and Nonattainment New Source Review (Renewal)",
+      "doc_type": "Notice",
+      "publication_date": "2026-12-28",
+      "first_seen": "2026-12-28T22:08:50.969779"
+    },
+    "2026-26244": {
+      "document_number": "2026-26244",
+      "title": "Agency Information Collection Activities; Submission to the Office of Management and Budget for Review and Approval; Comment Request; NSPS for Magnetic Tape Coating Facilities (Renewal)",
+      "doc_type": "Notice",
+      "publication_date": "2026-12-28",
+      "first_seen": "2026-12-28T22:08:50.969779"
+    },
+    "2026-26243": {
+      "document_number": "2026-26243",
+      "title": "Idaho: Notice of Determination of Adequacy of Idaho's Research, Development and Demonstration Permit Provisions for Municipal Solid Waste Landfills",
+      "doc_type": "Notice",
+      "publication_date": "2026-12-28",
+      "first_seen": "2026-12-28T22:08:50.969779"
+    },
+    "2026-26240": {
+      "document_number": "2026-26240",
+      "title": "Clean Air Act Operating Permit Program; Petition for Objection to State Operating Permit for LyondellBasell Acetyls, LLC, Harris County, Texas",
+      "doc_type": "Notice",
+      "publication_date": "2026-12-28",
+      "first_seen": "2026-12-28T22:08:50.969779"
+    },
+    "2026-26239": {
+      "document_number": "2026-26239",
+      "title": "Public Water System Supervision Program Revision for the State of Arkansas",
+      "doc_type": "Notice",
+      "publication_date": "2026-12-28",
+      "first_seen": "2026-12-28T22:08:50.969779"
+    },
+    "2026-26238": {
+      "document_number": "2026-26238",
+      "title": "Human Studies Review Board (HSRB) Meetings for 2027",
+      "doc_type": "Notice",
+      "publication_date": "2026-12-28",
+      "first_seen": "2026-12-28T22:08:50.969779"
+    },
+    "2026-26237": {
+      "document_number": "2026-26237",
+      "title": "Public Meeting of the Clean Air Scientific Advisory Committee (CASAC) on Lead",
+      "doc_type": "Notice",
+      "publication_date": "2026-12-28",
+      "first_seen": "2026-12-28T22:08:50.969779"
     }
   },
   "committee_items": {
